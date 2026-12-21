@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sidebar notes",
+    "description": "Adds a Notes entry to the left sidebar and opens a scratchpad that saves automatically to the DSH data directory."
+  }
+}
